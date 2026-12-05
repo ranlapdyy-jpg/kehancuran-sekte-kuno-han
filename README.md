@@ -42,5 +42,6 @@ Visual: Zuu Lieng terdiam, kipasnya turun perlahan. Dia menatap mata Xian Dy yan
 Zuu Lieng (pelan): Baik... Aku beri kau satu kesempatan. Tapi kalau kau bohong, aku sendiri yang akan mengakhiri ini.
 Narator: Dua keturunan sekte yang hancur... satu musuh yang sama... dan sebuah janji baru dimulai.
 Teks Akhir: EPISODE 2 - PERTEMUAN DI KOTA TERLARANG
+
 ![Poster 1](WhatsApp Image 2026-12-05 at 17.24.33.jpeg)
 ![Poster 2](WhatsApp Image 2026-12-05 at 17.24.34.jpeg)
